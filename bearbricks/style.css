@@ -1,0 +1,147 @@
+/* Bearbricks Specific Styles */
+
+body {
+    background: #000;
+}
+
+.entry-title {
+    color: #fff;
+}
+
+.bearbrick-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 3rem 0;
+}
+
+.bearbrick-image {
+    position: relative;
+    overflow: hidden;
+    border: 3px solid #fff;
+}
+
+.bearbrick-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.size-chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 2rem;
+    margin: 4rem 0;
+    padding: 3rem;
+    background: #111;
+    border: 1px solid #fff;
+}
+
+.size-item {
+    text-align: center;
+}
+
+.size-visual {
+    background: #fff;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-weight: 700;
+}
+
+.size-100 .size-visual {
+    width: 40px;
+    height: 60px;
+}
+
+.size-400 .size-visual {
+    width: 60px;
+    height: 90px;
+}
+
+.size-1000 .size-visual {
+    width: 80px;
+    height: 120px;
+}
+
+.size-label {
+    font-size: 0.875rem;
+    color: #ccc;
+    font-weight: 500;
+}
+
+.collab-timeline {
+    margin: 4rem 0;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    background: #111;
+    border-left: 4px solid #fff;
+}
+
+.timeline-year {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    min-width: 80px;
+}
+
+.timeline-content h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+.timeline-content p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 3rem 0;
+}
+
+.culture-card {
+    padding: 2rem;
+    background: #111;
+    border: 2px solid #fff;
+}
+
+.culture-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+.culture-text {
+    font-size: 0.95rem;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .culture-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .size-chart {
+        gap: 1rem;
+    }
+    
+    .bearbrick-gallery {
+        grid-template-columns: 1fr;
+    }
+}
